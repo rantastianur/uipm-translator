@@ -1,0 +1,6 @@
+{
+  "name": "UIPM Translator",
+  "description": "Multilingual voice studio powered by native Text-to-Speech for natural, verbatim speech generation across languages, including long-form narrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
